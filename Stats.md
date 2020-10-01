@@ -1,4 +1,3 @@
-![GitHub Repo stars](https://img.shields.io/github/stars/RealRedcodi/Basic-Website-Template?style=social)
 ![Release Version](https://img.shields.io/github/v/release/RealRedcodi/Basic-Website-Template)
 ![Last Commit](https://img.shields.io/github/last-commit/RealRedcodi/Basic-Website-Template)
 ![Release Date](https://img.shields.io/github/release-date/RealRedcodi/Basic-Website-Template)
